@@ -2928,7 +2928,7 @@ z
     <use xlink:href="#Manrope-Regular-73" transform="translate(1120.550125 0)"/>
    </g>
   </g>
-  <g id="legend_1">
+  <g id="legend_1" transform="translate(0 -10)">
    <g id="line2d_34">
     <path d="M 106.664297 71.735 
 L 114.364297 71.735 
